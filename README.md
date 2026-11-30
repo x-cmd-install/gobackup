@@ -38,22 +38,22 @@ Total: **13,959** lines of code across **117** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,096 · **Forks**: 341 · **Open issues**: 193 · **Contributors**: 49
+- **Stars**: 3,096 · **Forks**: 341 · **Open issues**: 194 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 142 · **Open PRs**: 4 · **Closed issues**: 185 · **Open issues**: 8 · **Commits**: 540
+- **Releases**: 75 · **Merged PRs**: 142 · **Open PRs**: 4 · **Closed issues**: 185 · **Open issues**: 9 · **Commits**: 540
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 3 | 0 | 3 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 4 | 0 | 4 | 0 |
-| last180d | 2026-06-02 | 1 | 0 | 4 | 1 | 4 | 3 |
-| 360d | 2025-12-04 | 3 | 15 | 4 | 12 | 5 | 17 |
-| last720d | 2024-12-09 | 12 | 38 | 4 | 41 | 6 | 49 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 3 | 0 | 4 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 4 | 0 | 5 | 0 |
+| last180d | 2026-06-03 | 1 | 0 | 4 | 1 | 5 | 3 |
+| 360d | 2025-12-05 | 3 | 15 | 4 | 12 | 6 | 17 |
+| last720d | 2024-12-10 | 12 | 38 | 4 | 41 | 7 | 47 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for gobackup lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:16:29Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:11:46Z._

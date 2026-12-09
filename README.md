@@ -14,14 +14,14 @@ x install gobackup
 
 ## Code insight
 
-Total: **13,959** lines of code across **117** files in the top 5 languages.
+Total: **14,058** lines of code across **117** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,144 | 615 | 1,706 | 94 |
+| Go | 8,235 | 623 | 1,724 | 94 |
 | Json | 4,890 | 0 | 0 | 4 |
 | Tsx | 351 | 6 | 33 | 6 |
-| Yaml | 301 | 6 | 0 | 12 |
+| Yaml | 309 | 8 | 0 | 12 |
 | Dockerfile | 81 | 10 | 7 | 1 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **13,959** lines of code across **117** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.1.1` (2026-07-06)
-- **Last commit**: 2026-08-14
+- **Last commit**: 2026-12-08
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 3,098 · **Forks**: 341 · **Open issues**: 194 · **Contributors**: 49
+- **Stars**: 3,100 · **Forks**: 341 · **Open issues**: 194 · **Contributors**: 50
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 142 · **Open PRs**: 4 · **Closed issues**: 185 · **Open issues**: 9 · **Commits**: 540
+- **Releases**: 75 · **Merged PRs**: 143 · **Open PRs**: 4 · **Closed issues**: 186 · **Open issues**: 8 · **Commits**: 541
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 1 | 0 | 3 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 3 | 0 | 5 | 0 |
-| last180d | 2026-06-11 | 1 | 0 | 4 | 1 | 5 | 3 |
-| 360d | 2025-12-13 | 3 | 14 | 4 | 11 | 6 | 17 |
-| last720d | 2024-12-18 | 10 | 35 | 4 | 41 | 7 | 45 |
+| 30d | 2026-11-09 | 0 | 1 | 0 | 1 | 1 | 1 |
+| last60d | 2026-10-10 | 0 | 1 | 1 | 1 | 2 | 1 |
+| 90d | 2026-09-10 | 0 | 1 | 3 | 1 | 4 | 1 |
+| last180d | 2026-06-12 | 1 | 1 | 4 | 2 | 4 | 4 |
+| 360d | 2025-12-14 | 3 | 15 | 4 | 12 | 5 | 18 |
+| last720d | 2024-12-19 | 10 | 36 | 4 | 42 | 6 | 46 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for gobackup lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:41:21Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:09:08Z._

@@ -38,7 +38,7 @@ Total: **14,058** lines of code across **117** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,102 · **Forks**: 342 · **Open issues**: 194 · **Contributors**: 50
+- **Stars**: 3,101 · **Forks**: 342 · **Open issues**: 194 · **Contributors**: 50
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **14,058** lines of code across **117** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 1 | 0 | 1 | 1 | 1 |
-| last60d | 2026-10-14 | 0 | 1 | 1 | 1 | 2 | 1 |
-| 90d | 2026-09-14 | 0 | 1 | 3 | 1 | 4 | 1 |
-| last180d | 2026-06-16 | 1 | 1 | 4 | 2 | 4 | 4 |
-| 360d | 2025-12-18 | 3 | 15 | 4 | 12 | 5 | 13 |
-| last720d | 2024-12-23 | 10 | 36 | 4 | 42 | 6 | 46 |
+| 30d | 2026-11-14 | 0 | 1 | 0 | 1 | 1 | 1 |
+| last60d | 2026-10-15 | 0 | 1 | 1 | 1 | 2 | 1 |
+| 90d | 2026-09-15 | 0 | 1 | 3 | 1 | 4 | 1 |
+| last180d | 2026-06-17 | 1 | 1 | 4 | 2 | 4 | 4 |
+| 360d | 2025-12-19 | 3 | 13 | 4 | 12 | 5 | 13 |
+| last720d | 2024-12-24 | 10 | 36 | 4 | 42 | 6 | 46 |
 
 ## Release assets
 
@@ -65,6 +65,14 @@ Total: **14,058** lines of code across **117** files in the top 5 languages.
 | [gobackup-linux-arm64.tar.gz](https://github.com/gobackup/gobackup/releases/download/v3.1.1/gobackup-linux-arm64.tar.gz) | 10.1 MiB | `native/linux/arm64` |
 | [gobackup_3.1.1_checksums.txt](https://github.com/gobackup/gobackup/releases/download/v3.1.1/gobackup_3.1.1_checksums.txt) | 378 B | `other` |
 
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/gobackup). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.1.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for gobackup lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gobackup` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +82,4 @@ Install metadata for gobackup lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:07:48Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:59:31Z._

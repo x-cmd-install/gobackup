@@ -48,12 +48,12 @@ Total: **14,058** lines of code across **117** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 0 | 1 | 1 | 1 |
-| last60d | 2026-10-16 | 0 | 1 | 1 | 1 | 2 | 1 |
-| 90d | 2026-09-16 | 0 | 1 | 3 | 1 | 4 | 1 |
-| last180d | 2026-06-18 | 1 | 1 | 4 | 2 | 4 | 4 |
-| 360d | 2025-12-20 | 2 | 13 | 4 | 12 | 5 | 13 |
-| last720d | 2024-12-25 | 10 | 36 | 4 | 42 | 6 | 46 |
+| 30d | 2026-11-16 | 0 | 1 | 0 | 1 | 1 | 1 |
+| last60d | 2026-10-17 | 0 | 1 | 1 | 1 | 2 | 1 |
+| 90d | 2026-09-17 | 0 | 1 | 3 | 1 | 4 | 1 |
+| last180d | 2026-06-19 | 1 | 1 | 4 | 2 | 4 | 4 |
+| 360d | 2025-12-21 | 2 | 13 | 4 | 11 | 5 | 13 |
+| last720d | 2024-12-26 | 10 | 36 | 4 | 42 | 6 | 46 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for gobackup lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:54:25Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:07:45Z._
